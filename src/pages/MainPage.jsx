@@ -100,6 +100,8 @@ export default function MainPage() {
               <br />
               모아에서 완성해요
             </h1>
+            {/* 배송비 혜택: 전 상품 무료배송 (2026-12-10) */}
+            <span className="tag tag-lg main-banner-tag">전 상품 무료배송</span>
           </div>
           {/* 로딩 시간(R-24): 배너 사진은 먼저, 화면 아래 카드·후기 사진은 가까워질 때 받음 (2026-11-23) */}
           <div className="main-banner-image">

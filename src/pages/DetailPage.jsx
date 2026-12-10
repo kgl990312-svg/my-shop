@@ -82,6 +82,8 @@ export default function DetailPage() {
               <span className="tag tag-lg">크기 {fmtSize(type.size, true)}</span>
               {/* 모든 종류 공통 호환 규격 — 자세한 설명은 아래 "사이즈 > 호환 규격 안내" */}
               <span className="tag tag-lg">{COMPAT_TAG}</span>
+              {/* 배송비 혜택 (2026-12-10) */}
+              <span className="tag tag-lg">전 상품 무료배송</span>
             </div>
             <span className="detail-price">{fmtPrice(type.price)}원</span>
             {/* 꾸미기 추가 요금 안내: 핵심 문장 + 추가 요금은 보조 글자로 */}

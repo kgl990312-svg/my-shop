@@ -22,7 +22,9 @@ const ROUTES = {
 
 function Pages() {
   const { location } = useRouter();
-  const Page = ROUTES[location.pathname] || MainPage;
+  // 주소 끝에 "/"가 붙어 들어와도(/detail/) 같은 페이지로 연다 (2026-12-10)
+  const path = location.pathname.length > 1 ? location.pathname.replace(/\/$/, '') : location.pathname;
+  const Page = ROUTES[path] || MainPage;
   return <Page key={location.pathname + location.search} />;
 }
 

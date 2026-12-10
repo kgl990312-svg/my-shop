@@ -53,6 +53,11 @@
   letter-spacing: -0.02em;
 }
 
+/* 배너 배경과 태그 배경(--bg-soft)이 같아서 태그만 흰 바탕으로 (2026-12-10) */
+.main-banner-tag {
+  background: var(--bg-surface);
+}
+
 .main-banner-image {
   /* 로딩 시간(R-24): 사진은 투명하게 시작하면 화면에 늦게 잡혀서, 올라오는 움직임만 남김 (2026-11-23) */
   animation: banner-rise 0.6s ease 0.15s both;
