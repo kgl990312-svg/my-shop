@@ -33,7 +33,7 @@ function ReviewText({ text }) {
     };
   }, [text]);
 
-  // 흐르는 시간은 전체의 70%, 앞뒤 15%씩 멈춤
+  // 마우스를 올리면 바로 흐르기 시작: 흐르는 시간은 전체의 70%, 끝에서 15% 멈춤 → 처음으로 돌아가 15% 멈춤
   const duration = shift / MARQUEE_SPEED / 0.7;
   return (
     <p

@@ -334,7 +334,7 @@
   text-overflow: ellipsis;
 }
 
-/* 마우스를 올리면(키보드 선택 포함) 한 줄 문구가 옆으로 흐름: 멈춤 → 끝까지 → 멈춤 → 처음부터 반복 */
+/* 마우스를 올리면(키보드 선택 포함) 한 줄 문구가 옆으로 흐름: 바로 흐름 → 끝에서 멈춤 → 처음에서 멈춤 → 반복 */
 .rv-card:hover .rv-text.is-long,
 .rv-card:focus-within .rv-text.is-long {
   text-overflow: clip;
@@ -346,14 +346,18 @@
   animation: rv-marquee var(--rv-dur) linear infinite;
 }
 
+/* 마우스를 올리면 바로 흐름 → 끝에서 잠깐 멈춤 → 처음으로 돌아가 잠깐 멈춤 → 반복 */
 @keyframes rv-marquee {
-  0%,
-  15% {
+  0% {
     transform: translateX(0);
   }
-  85%,
-  100% {
+  70%,
+  85% {
     transform: translateX(var(--rv-shift));
+  }
+  85.01%,
+  100% {
+    transform: translateX(0);
   }
 }
 
