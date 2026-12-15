@@ -167,6 +167,8 @@
   my-shop/
     index.html, package.json, vite.config.js
     public/          favicon.png (파비콘)
+    assets/          로고, 이미지, 폰트 (수업 기준 폴더. 사이트는 src/assets를 씀)
+    design/          화면 이미지 (수업 기준 폴더. docs/png와 같은 그림)
     docs/            기획 문서(md)
       design-system/ 색상, 타이포, 간격, 컴포넌트 등 디자인 규칙
       html/          완성된 화면의 HTML. 구현의 정답지
