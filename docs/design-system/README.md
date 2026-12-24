@@ -85,7 +85,7 @@
 
 ## 컴포넌트
 
-Logo, NavBar, Button, Tabs, Input, Choice, Tag, CaseCard, ReviewCard, BottomBar, Dialog, Footer. 각 컴포넌트의 README에 쓰는 곳과 규칙을 적었어요.
+Logo, NavBar, Button, Tabs, Input, Choice, Tag, CaseCard, CaseView, ReviewCard, BottomBar, Dialog, Footer. 각 컴포넌트의 README에 쓰는 곳과 규칙을 적었어요.
 
 ## 휴대폰·태블릿
 
